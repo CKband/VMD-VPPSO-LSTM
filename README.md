@@ -1,0 +1,1 @@
+These experiments were conducted on a computer equipped with a 12th Gen Intel Core i9-12900KF processor and an NVIDIA GeForce RTX 5080 graphics card. CUDA version 11.8 was used, with Tensorflow 2.10.0 serving as the primary deep learning framework. Python version 3.10 was managed via Anaconda. 
